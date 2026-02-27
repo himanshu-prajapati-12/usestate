@@ -1,0 +1,23 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+p{
+  background-color: #afa6a6; 
+width: fit-content;
+padding: 50px 100px;
+font-size: 80px;
+border-radius: 10px;
+margin-left: 30px;
+margin-top: 20px;
+}
+button{
+  padding: 10px 20px;
+  margin: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: aqua;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 20px;
+
+}
